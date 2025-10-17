@@ -1,0 +1,8 @@
+# Ignore environment variables file
+.env
+
+# Ignore Python virtual environment folder
+venv/
+
+# Ignore Python cache folder
+__pycache__/
